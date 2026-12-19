@@ -11,21 +11,18 @@ ralph/logs/
 # third-party listing screenshots: observation only, not redistributed
 replica/evidence/*.png
 
-# third-party site screenshots (supervised profiling), not redistributed
-ralph/evidence/amazon/*.png
-ralph/evidence/webbrowsertools/*.png
-
 # Impeccable install (owner ran npx impeccable install 2026-10-18): local tooling, not app code
 .claude/skills/impeccable/
 .claude/agents/
 .claude/settings.local.json
-ralph/evidence/amazon/video1/
-ralph/evidence/amazon/video2/
-ralph/evidence/quiettown-*.png
-ralph/evidence/quiettown-*.png
 e2e/regression-out/
 
 # release tooling: store API keys and fastlane output never go in git
 *.p8
 store/ios/metadata/review_information/phone_number.txt
 fastlane/report.xml
+
+# Local QA evidence and raw captures. Keep the final store listings tracked.
+/ralph/evidence/
+/store/**/raw/
+/store/**/raw-captures/
